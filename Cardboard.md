@@ -1,0 +1,1 @@
+Cardbaord is the second box that you unlock. It's cost normally is 1 mola it can sell from 0.80 mola to 1.20 mola. It costs 15 mola to unlock.
