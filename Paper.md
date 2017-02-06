@@ -1,0 +1,1 @@
+Paper is the first box that you unlock. It's cost at all times is 0.05 mola it can sell from 0.05 mola to 0.15 mola. There is no point in the game where you have no boxes and not enough to buy paper.
