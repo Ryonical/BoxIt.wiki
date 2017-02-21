@@ -1,1 +1,1 @@
-Thorbyis the sixth box that you unlock. It has uses in almost nothing. It's cost is 20.00 mola it can sell from 10.00 mola to 40.00 mola.
+Thorbyis the sixth box that you unlock. It has uses in almost nothing. It's cost is 20.00 mola it can sell from 10.00 mola to 40.00 mola. It costs 3840 mola to unlock.
