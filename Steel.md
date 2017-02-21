@@ -1,0 +1,1 @@
+Plastic is the fourth box that you unlock. It's base cost is 6.00 mola it can sell from 7.50 mola to 12.50 mola. It costs 240 mola to unlock.
