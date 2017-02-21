@@ -1,1 +1,1 @@
-Plastic is the third box that you unlock. It's base cost is 3.00 mola it can sell from 4.50 mola to 5.50 mola. It costs 60 mola to unlock.
+Plastic is the third box that you unlock. It has uses in the house. It's base cost is 3.00 mola it can sell from 4.50 mola to 5.50 mola. It costs 60 mola to unlock.
