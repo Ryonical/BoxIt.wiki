@@ -1,1 +1,1 @@
-Plarbin is the last box that you unlock. It has uses in lunches. It's cost at all times is 0.05 mola it can sell from 0.05 mola to 0.15 mola. There is no point in the game where you have no boxes and not enough to buy paper.
+Plarbin is the last box that you unlock. It has uses in well what doesn't have uses for it would be a better question. It's cost is 15.00 mola it can sell from 25.00 mola to 35.00 mola. It costs 15360 mola to unlock.
