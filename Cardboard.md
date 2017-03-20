@@ -1,1 +1,1 @@
-Cardbaord is the second box that you unlock. It has uses in stores. It's cost normally is 1 mola it can sell from 0.80 mola to 1.20 mola. It costs 15 mola to unlock.
+Cardbaord is the second box that you unlock. It has uses in stores. It's cost normally is 1 mola it can sell from 1.05 mola to 1.45 mola. It costs 15 mola to unlock.
