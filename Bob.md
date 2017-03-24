@@ -1,0 +1,1 @@
+Bob is the opposing AI that is your competitor.
