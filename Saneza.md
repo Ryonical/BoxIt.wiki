@@ -1,1 +1,1 @@
-Saneza is the fifth box that you unlock. It is a futuristic material that is similar to plastic but is resistant to bacteria so is used in cooking and medicine. It's base cost is 5.00 mola it can sell from 13.00 mola to 5.00 mola. It costs 960 mola to unlock.
+Saneza is the fifth box that you unlock. It is a futuristic material that is similar to plastic but is resistant to bacteria so is used in cooking and medicine. It's base cost is 5.00 mola it can sell from 5.00 mola to 13.00 mola. It costs 960 mola to unlock.
